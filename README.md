@@ -32,8 +32,8 @@
 
 ```dart
 class AboutMe {
-  final role = ["Full Stack Developer", "Cyber Security Learner"];
-  final focus = ["Web Development", "Penetration Testing"];
+  final role = ["Network & Security Engineer", "Cyber Security Learner"];
+  final focus = ["Network & Security", "Penetration Testing"];
   final tools = ["Linux", "Git", "VS Code"];
 }
 
