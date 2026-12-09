@@ -5,7 +5,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=IM+SAMER+AYMAN;Full+Stack+Developer;Cyber+Security+Learner"/>
 
-  <h4>· Cyber Security Learner</h4>
+  <h4>·Aspiring Cybersecurity Engineer | Penetration Tester | Vulnerability Assessment | Offensive Security | Network & Security Engineering</h4>
 
   <details>
     <summary>Busy coding & Vibing to</summary>
